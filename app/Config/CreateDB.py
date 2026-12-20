@@ -17,6 +17,8 @@ def create_DB():
 
         session.sql("CREATE DATABASE IF NOT EXISTS ORDERS_SALES").collect()
         session.sql("CREATE SCHEMA IF NOT EXISTS ORDERS_SALES.BRONZE").collect()
+        session.sql("CREATE SCHEMA IF NOT EXISTS ORDERS_SALES.SILVER").collect()
+        session.sql("CREATE SCHEMA IF NOT EXISTS ORDERS_SALES.GOLD").collect()
 
         print("Database and Schema created")
 
