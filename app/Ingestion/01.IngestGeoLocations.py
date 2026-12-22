@@ -3,7 +3,8 @@ from snowflake.snowpark.functions import *
 import snowflake.connector
 from snowflake.snowpark import Session
 import os
-from config import connection_parameters
+import pandas as pd
+from Config import connection_parameters
 
 # Create a Snowflake session
 session = Session.builder.configs(connection_parameters).create()
